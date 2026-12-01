@@ -1,0 +1,6 @@
+{
+  "name": "모노그래프 — 한 페이지 사진 앨범 & PDF 제작기",
+  "description": "여러 장의 사진을 올려 한 쪽에 한 장씩 감상하고 제목과 설명을 기록해 PDF로 저장하는 사진 앨범 앱입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
